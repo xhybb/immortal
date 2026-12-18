@@ -144,7 +144,6 @@ define Device/embedfire_lubancat-2n
   DEVICE_VENDOR := EmbedFire
   DEVICE_MODEL := LubanCat-2N
   DEVICE_PACKAGES := kmod-r8125 -urngd kmod-ata-ahci
-  UBOOT_DEVICE_NAME := lubancat-2n-rk3568
 endef
 TARGET_DEVICES += embedfire_lubancat-2n
 
