@@ -140,10 +140,9 @@ endef
 TARGET_DEVICES += ezpro_mrkaio-m68s
 
 define Device/embedfire_lubancat-2n
+  $(Device/rk3568)
   DEVICE_VENDOR := EmbedFire
   DEVICE_MODEL := LubanCat-2N
-  SOC := rk3568
-  BOOT_FLOW := pine64-img
   DEVICE_PACKAGES := kmod-r8125 -urngd kmod-ata-ahci
 endef
 TARGET_DEVICES += embedfire_lubancat-2n
